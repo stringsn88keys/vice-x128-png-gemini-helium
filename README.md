@@ -2,7 +2,11 @@
 
 Convert a PNG image into optimized **Commodore 128 BASIC 7.0** multicolor bitmap drawing commands (`GRAPHIC 3,1`, `COLOR`, `BOX`, `DRAW`), stream them over the emulated RS-232/COM port of **VICE `x128`**, and render the image live inside the emulator.
 
-![Rendered baboon.png in VICE x128 multicolor bitmap mode](x128_baboon_output.png)
+## Comparison
+
+| Original PNG | VICE x128 output |
+|---|---|
+| <img src="baboon.png" width="384"> | <img src="x128_baboon_output.png" width="384"> |
 
 ## Files
 
