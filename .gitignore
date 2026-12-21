@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.prg
+preview*.png
+*_cmds.bas
+x128_shot*.png
